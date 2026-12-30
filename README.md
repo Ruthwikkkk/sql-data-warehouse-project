@@ -1,2 +1,5 @@
-# sql-data-warehouse-project
-Building a modern data warehouse with SQl server,including ETL processes,data modeling  and anlalytics
+# Data warehouse project 
+
+Welcome to Data Warehouse and analytics project!
+
+This project shows us 
